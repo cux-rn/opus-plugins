@@ -1,0 +1,23 @@
+{
+  "id": "deezer-spotify",
+  "name": "Deezer / Spotify",
+  "version": "1.1.1",
+  "author": "Opus",
+  "description": "Covers (up to 1000 px), artist pictures and 30-second previews from Deezer's public API, no account needed. Add your own Spotify Client ID and Secret to also search Spotify's official Web API.",
+  "entry": "main.js",
+  "permissions": ["network", "storage"],
+  "settings": [
+    {
+      "key": "spotify_client_id",
+      "label": "Spotify Client ID (optional)",
+      "type": "text",
+      "placeholder": "Leave empty to use Deezer only"
+    },
+    {
+      "key": "spotify_client_secret",
+      "label": "Spotify Client Secret (optional)",
+      "type": "secret",
+      "placeholder": "From an app in the Spotify Developer Dashboard"
+    }
+  ]
+}

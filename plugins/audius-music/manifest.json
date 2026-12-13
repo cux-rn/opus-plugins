@@ -1,0 +1,9 @@
+{
+  "id": "audius-music",
+  "name": "Audius",
+  "version": "1.0.1",
+  "author": "Opus",
+  "description": "Search and play full tracks from Audius, an open music streaming network, through its public API. No account needed.",
+  "entry": "main.js",
+  "permissions": ["network"]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Opus official plugins",
+  "plugins": [
+    {
+      "id": "audius-music",
+      "name": "Audius",
+      "version": "1.0.1",
+      "description": "Search and play full tracks from Audius, an open music streaming network, through its public API. No account needed.",
+      "author": "Opus",
+      "homepage": "https://github.com/cux-rn/opus-plugins/tree/main/plugins/audius-music",
+      "permissions": [
+        "network"
+      ],
+      "files": [
+        {
+          "path": "main.js",
+          "url": "https://raw.githubusercontent.com/cux-rn/opus-plugins/main/plugins/audius-music/main.js",
+          "sha256": "d05cde31440864ff7460cf5283679dcff87dda41a9f856c6ee5877bb2c2e441d"
+        },
+        {
+          "path": "manifest.json",
+          "url": "https://raw.githubusercontent.com/cux-rn/opus-plugins/main/plugins/audius-music/manifest.json",
+          "sha256": "ca824a60580b618ba1bab9ca23116489b667ed00891b4a42ad8a6e7b99ac01ac"
+        }
+      ]
+    },
+    {
+      "id": "deezer-spotify",
+      "name": "Deezer / Spotify",
+      "version": "1.1.1",
+      "description": "Covers (up to 1000 px), artist pictures and 30-second previews from Deezer's public API, no account needed. Add your own Spotify Client ID and Secret to also search Spotify's official Web API.",
+      "author": "Opus",
+      "homepage": "https://github.com/cux-rn/opus-plugins/tree/main/plugins/deezer-spotify",
+      "permissions": [
+        "network",
+        "storage"
+      ],
+      "files": [
+        {
+          "path": "main.js",
+          "url": "https://raw.githubusercontent.com/cux-rn/opus-plugins/main/plugins/deezer-spotify/main.js",
+          "sha256": "91706503cc9629661909b00e5b8ab12521dcfbbb95a958ff287f6f015e55cb7e"
+        },
+        {
+          "path": "manifest.json",
+          "url": "https://raw.githubusercontent.com/cux-rn/opus-plugins/main/plugins/deezer-spotify/manifest.json",
+          "sha256": "adaa739e0c3d7f59b4657fe2ad5754e03b2e90ea4dc4c91272d7eeb484b9fef7"
+        }
+      ]
+    },
+    {
+      "id": "lrclib-lyrics",
+      "name": "LRCLIB Lyrics",
+      "version": "1.0.1",
+      "description": "Synced and plain lyrics from LRCLIB (lrclib.net), an open lyrics database. Looks up only when you ask for lyrics.",
+      "author": "Opus",
+      "homepage": "https://github.com/cux-rn/opus-plugins/tree/main/plugins/lrclib-lyrics",
+      "permissions": [
+        "network"
+      ],
+      "files": [
+        {
+          "path": "main.js",
+          "url": "https://raw.githubusercontent.com/cux-rn/opus-plugins/main/plugins/lrclib-lyrics/main.js",
+          "sha256": "91212b5dc46dbae9d6bf60612dd533962b48fa734c7be4ae6a8423add6faec79"
+        },
+        {
+          "path": "manifest.json",
+          "url": "https://raw.githubusercontent.com/cux-rn/opus-plugins/main/plugins/lrclib-lyrics/manifest.json",
+          "sha256": "454c28792d5efe778bcbf216177f71d2389b5296db0067c34fafbc2f0debe341"
+        }
+      ]
+    }
+  ]
+}

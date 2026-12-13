@@ -1,0 +1,9 @@
+{
+  "id": "lrclib-lyrics",
+  "name": "LRCLIB Lyrics",
+  "version": "1.0.1",
+  "author": "Opus",
+  "description": "Synced and plain lyrics from LRCLIB (lrclib.net), an open lyrics database. Looks up only when you ask for lyrics.",
+  "entry": "main.js",
+  "permissions": ["network"]
+}
